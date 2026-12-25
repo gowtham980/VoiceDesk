@@ -1,0 +1,43 @@
+.build/
+.swiftpm/
+.DS_Store
+
+# Local build outputs and QA artifacts
+DerivedData/
+build/
+*.app/
+*.dSYM/
+*.xcarchive/
+*.xcresult/
+*.xcuserstate
+xcuserdata/
+*.ipa
+*.dmg
+*.pkg
+*.log
+*.profraw
+*.profdata
+/docs/design/evidence/
+
+# Local notes and configuration
+/local/
+/notes/
+/scratch/
+*.local
+*.local.*
+.env
+.env.*
+AGENTS.md
+CONTEXT.md
+
+# Local credentials and signing material
+*.provisionprofile
+*.mobileprovision
+*.entitlements
+*.p12
+*.pfx
+*.p8
+*.pem
+*.key
+*.cer
+*.keychain*
